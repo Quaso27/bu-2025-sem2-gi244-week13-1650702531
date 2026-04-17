@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\GI244\\Final\\bu-2025-sem2-gi244-week13-1650702531\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46E1FF66-7FDC-D6C8-5D5D-873CCDD7CBD9}|Assembly-CSharp.csproj|e:\\gi244\\final\\bu-2025-sem2-gi244-week13-1650702531\\assets\\scripts\\persistentobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46E1FF66-7FDC-D6C8-5D5D-873CCDD7CBD9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\persistentobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46E1FF66-7FDC-D6C8-5D5D-873CCDD7CBD9}|Assembly-CSharp.csproj|e:\\gi244\\final\\bu-2025-sem2-gi244-week13-1650702531\\assets\\scripts\\anotherobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46E1FF66-7FDC-D6C8-5D5D-873CCDD7CBD9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\anotherobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AnotherObject.cs",
+              "DocumentMoniker": "E:\\GI244\\Final\\bu-2025-sem2-gi244-week13-1650702531\\Assets\\Scripts\\AnotherObject.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\AnotherObject.cs",
+              "ToolTip": "E:\\GI244\\Final\\bu-2025-sem2-gi244-week13-1650702531\\Assets\\Scripts\\AnotherObject.cs",
+              "RelativeToolTip": "Assets\\Scripts\\AnotherObject.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T01:52:12.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PersistentObject.cs",
+              "DocumentMoniker": "E:\\GI244\\Final\\bu-2025-sem2-gi244-week13-1650702531\\Assets\\Scripts\\PersistentObject.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PersistentObject.cs",
+              "ToolTip": "E:\\GI244\\Final\\bu-2025-sem2-gi244-week13-1650702531\\Assets\\Scripts\\PersistentObject.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PersistentObject.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwDYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T01:51:41.503Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
